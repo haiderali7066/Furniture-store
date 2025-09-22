@@ -38,12 +38,25 @@ export function VideoSection() {
             </div> */}
 
             {/* Background image for video thumbnail */}
-            <div
+            {/* <div
               className="absolute inset-0 bg-cover bg-center bg-secondary-foreground"
               style={{
-                backgroundImage: "url(/elegant-furniture-showroom-interior-design.jpg)",
+                backgroundImage:
+                  "url(/elegant-furniture-showroom-interior-design.jpg)",
               }}
-            />
+            /> */}
+            <div className="absolute inset-0 bg-secondary-foreground overflow-hidden">
+              <video
+                autoPlay
+                muted
+                loop
+                playsInline
+                className="w-full h-full object-cover"
+              >
+                <source src="/video/v1.mp4" type="video/mp4" />
+                Your browser does not support the video tag.
+              </video>
+            </div>
           </div>
 
           {/* <div className="container mx-auto px-4">
@@ -65,5 +78,5 @@ export function VideoSection() {
         </div>
       </div>
     </section>
-  )
+  );
 }
