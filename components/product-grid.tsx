@@ -104,6 +104,8 @@ const products = [
   },
 ]
 
+
+
 export function ProductGrid() {
   const [sortBy, setSortBy] = useState("featured")
   const [favorites, setFavorites] = useState<number[]>([])

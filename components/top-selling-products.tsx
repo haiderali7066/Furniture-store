@@ -15,7 +15,7 @@ const topSellingProducts = [
     name: "Executive Leather Chair",
     price: 45000,
     originalPrice: 55000,
-    image: "/executive-office-chair-leather-furniture.jpg",
+    image: "/c2.jfif",
     rating: 4.8,
     reviews: 124,
     badge: "Best Seller",
@@ -25,7 +25,7 @@ const topSellingProducts = [
     name: "Modern Dining Table",
     price: 85000,
     originalPrice: 95000,
-    image: "/modern-dining-table-wooden-furniture-set.jpg",
+    image: "/c1.jfif",
     rating: 4.9,
     reviews: 89,
     badge: "Top Rated",
@@ -35,7 +35,7 @@ const topSellingProducts = [
     name: "Luxury Sofa Set",
     price: 125000,
     originalPrice: 145000,
-    image: "/luxury-sofa-set-living-room-furniture.jpg",
+    image: "/s.jfif",
     rating: 4.7,
     reviews: 156,
     badge: "Premium",
@@ -45,7 +45,7 @@ const topSellingProducts = [
     name: "Wooden Bed Frame",
     price: 65000,
     originalPrice: 75000,
-    image: "/wooden-bed-frame-bedroom-furniture.jpg",
+    image: "/b.jfif",
     rating: 4.6,
     reviews: 98,
     badge: "Popular",
@@ -116,7 +116,7 @@ export function TopSellingProducts() {
                 className="group hover:shadow-md transition-all duration-300 flex-none w-80 snap-start bg-white shadow-sm"
               >
                 <CardContent className="p-0">
-                  <div className="relative overflow-hidden rounded-t-lg">
+                  <div className="relative overflow-hidden rounded-t-lg bg-amber-600">
                     <Image
                       src={product.image || "/placeholder.svg"}
                       alt={product.name}
